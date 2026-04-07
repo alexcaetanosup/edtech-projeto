@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <meta
+      name="description"
+      content="Plataforma de aprendizado EdTech com cursos interativos"
+    />
+    <title>EdTech - Plataforma de Aprendizagem</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Painel lateral esquerdo com menu de navegacao ------->
+      <aside class="left-panel" aria-label="Menu lateral">
+        <div class="panel-header">
+          <h2>Menu</h2>
+        </div>
+        <nav class="panel-nav">
+          <ul>
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li>
+              <div class="dropdown-header">
+                <a
+                  href="#"
+                  class="nav-link dropdown-trigger"
+                  id="projectsTrigger"
+                >
+                  Projects
+                  <span class="dropdown-arrow">▶</span>
+                </a>
+              </div>
+              <ul
+                class="submenu projects-submenu"
+                id="projectsSubmenu"
+                style="display: none"
+              >
+                <li>
+                  <div class="project-controls">
+                    <input
+                      type="text"
+                      id="projectSearch"
+                      placeholder="Buscar projeto..."
+                      class="project-search-input"
+                    />
+                    <select id="projectFilter" class="project-filter-select">
+                      <option value="all">Todos os projetos</option>
+                      <option value="completed">Concluidos</option>
+                      <option value="in-progress">Em andamento</option>
+                      <option value="pending">Pendentes</option>
+                    </select>
+                  </div>
+                  <ul class="project-list" id="projectList"></ul>
+                </li>
+              </ul>
+            </li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Conteudo principal da pagina -->
+      <main class="main-content">
+        <header class="top-header">
+          <div class="logo">
+            <h1>EdTech</h1>
+          </div>
+          <nav class="header-nav">
+            <ul>
+              <li><a href="#home" class="active">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+          <button
+            class="mobile-menu-btn"
+            aria-label="Menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </header>
+
+        <!-- Secao inicial Home -->
+        <section id="home" class="home-section">
+          <div class="hero">
+            <h2>Lorem ipsum dolor, sit amet consectetur adipiscing elit</h2>
+            <p>
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+          </div>
+
+          <!-- Player de video com suporte a YouTube -->
+          <section class="media-section">
+            <div class="video-container">
+              <div class="video-wrapper">
+                <iframe
+                  id="youtubeIframe"
+                  src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                  title="YouTube video player"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="random-video-btn-container">
+                <button id="randomVideoBtn" class="btn-random-video">
+                  Video Aleatorio
+                </button>
+              </div>
+            </div>
+            <div class="lateral-image">
+              <img
+                src="https://picsum.photos/id/1015/400/300"
+                alt="Imagem lateral"
+                loading="lazy"
+              />
+            </div>
+          </section>
+
+          <!-- Slider de imagens -->
+          <section class="slider-section">
+            <h3>Lorem ipsum dolor, sit amet consectetur adipiscing elit</h3>
+            <div class="slider-container">
+              <div class="slider-track" id="sliderTrack">
+                <div class="slide">
+                  <img
+                    src="https://picsum.photos/id/101/800/400"
+                    alt="Slide 1"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    src="https://picsum.photos/id/102/800/400"
+                    alt="Slide 2"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    src="https://picsum.photos/id/103/800/400"
+                    alt="Slide 3"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    src="https://picsum.photos/id/104/800/400"
+                    alt="Slide 4"
+                  />
+                </div>
+              </div>
+              <button class="slider-btn prev" aria-label="Anterior" disabled>
+                ❮
+              </button>
+              <button class="slider-btn next" aria-label="Proximo">❯</button>
+              <div class="slider-dots"></div>
+            </div>
+          </section>
+
+          <!-- Player de audio -->
+          <section class="audio-section">
+            <h3>Lorem ipsum dolor, sit amet consectetur adipiscing elit</h3>
+            <div class="audio-player">
+              <audio
+                controls
+                src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+              ></audio>
+            </div>
+          </section>
+
+          <!-- Card de destaque -->
+          <section class="highlight-section">
+            <div class="highlight-card">
+              <h3>Recurso em Destaque</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipiscing elit. Labore
+                nihil corporis suscipit soluta dolorem id consectetur.
+              </p>
+              <button class="btn-primary">Saiba mais</button>
+            </div>
+          </section>
+
+          <!-- Cards interativos que expandem -->
+          <section class="cards-section">
+            <h3>Lorem ipsum dolor, sit amet consectetur adipiscing elit</h3>
+            <div class="cards-grid" id="cardsGrid"></div>
+          </section>
+
+          <!-- Atividade discursiva com textarea -->
+          <section class="discursive-activity">
+            <h3>Atividade discursiva</h3>
+            <p>
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+            <div class="activity-container">
+              <textarea
+                id="discursiveAnswer"
+                rows="5"
+                placeholder="Digite sua resposta aqui..."
+                aria-label="Resposta"
+              ></textarea>
+              <div class="activity-actions">
+                <button id="discursiveResponder" class="btn-responder">
+                  Responder
+                </button>
+                <button id="discursiveAlterar" class="btn-alterar" disabled>
+                  Alterar
+                </button>
+              </div>
+              <div
+                id="discursiveFeedback"
+                class="feedback"
+                style="display: none"
+              ></div>
+            </div>
+          </section>
+
+          <!-- Atividade objetiva com checkbox -->
+          <section class="objective-activity">
+            <h3>Atividade Objetiva</h3>
+            <p>
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+            <div class="activity-container">
+              <div class="options-group" id="objectiveOptions">
+                <label class="option-item"
+                  ><input type="checkbox" value="opcao1" /> Opcao 1 - Lorem
+                  ipsum dolor sit amet</label
+                >
+                <label class="option-item"
+                  ><input type="checkbox" value="opcao2" /> Opcao 2 -
+                  Consectetur adipiscing elit</label
+                >
+                <label class="option-item"
+                  ><input type="checkbox" value="opcao3" /> Opcao 3 - Labore
+                  nihil corporis suscipit</label
+                >
+                <label class="option-item"
+                  ><input type="checkbox" value="opcao4" /> Opcao 4 - Soluta
+                  dolorem id consectetur</label
+                >
+              </div>
+              <div class="activity-actions">
+                <button id="objectiveResponder" class="btn-responder" disabled>
+                  Responder
+                </button>
+                <button id="objectiveAlterar" class="btn-alterar" disabled>
+                  Alterar
+                </button>
+              </div>
+              <div
+                id="objectiveFeedback"
+                class="feedback"
+                style="display: none"
+              ></div>
+            </div>
+          </section>
+
+          <!-- Accordion de perguntas frequentes -->
+          <section class="faq-section">
+            <h3>Perguntas frequentes</h3>
+            <div class="accordion" id="accordion"></div>
+          </section>
+        </section>
+
+        <!-- Secao Sobre -->
+        <section id="about" class="about-section" style="display: none">
+          <h2>Sobre a EdTech</h2>
+          <div class="about-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <h3>Nossa Missao</h3>
+            <p>
+              Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <h3>Nossa Visao</h3>
+            <p>
+              Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+              officia deserunt mollit anim id est laborum.
+            </p>
+            <h3>Nossos Valores</h3>
+            <ul>
+              <li>Inovacao constante</li>
+              <li>Excelencia academica</li>
+              <li>Inclusao e diversidade</li>
+              <li>Sustentabilidade</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Secao Servicos -->
+        <section id="services" class="services-section" style="display: none">
+          <h2>Nossos Servicos</h2>
+          <p>Conheca tudo o que oferecemos para sua jornada de aprendizado</p>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">🎓</div>
+              <h3>Cursos Online</h3>
+              <p>Mais de 500 cursos</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">📚</div>
+              <h3>Biblioteca Digital</h3>
+              <p>Acesso a milhares de livros</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">👨‍🏫</div>
+              <h3>Mentoria</h3>
+              <p>Acompanhamento personalizado</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">📊</div>
+              <h3>Certificacoes</h3>
+              <p>Certificados reconhecidos</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Secao Contato -->
+        <section id="contact" class="contact-section" style="display: none">
+          <h2>Contato</h2>
+          <p>Entre em contato conosco. Estamos aqui para ajudar!</p>
+          <div class="contact-container">
+            <div class="contact-info">
+              <div class="info-item">
+                <span class="info-icon">📍</span>
+                <p>Av. Paulista, 1000 - Sao Paulo, SP</p>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">📧</span>
+                <p>contato@edtech.com.br</p>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">📞</span>
+                <p>(11) 4000-0000</p>
+              </div>
+            </div>
+            <form id="contactForm">
+              <input type="text" placeholder="Seu nome" required />
+              <input type="email" placeholder="Seu e-mail" required />
+              <textarea placeholder="Mensagem" rows="4" required></textarea>
+              <button type="submit" class="btn-primary">Enviar mensagem</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/activities.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/cards.js"></script>
+    <script src="js/accordion.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
